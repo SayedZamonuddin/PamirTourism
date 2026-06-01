@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Wakhan Valley Heritage | Tagho Tourism</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+body { font-family: 'Space Grotesk', sans-serif; }
+.material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+</style>
+</head>
+<body class="bg-background-light font-display text-slate-900 antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 px-6 lg:px-20 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<a href="Explorer.html" class="flex items-center gap-3 no-underline">
+<span class="material-symbols-outlined text-primary text-3xl">landscape</span>
+<span class="text-slate-900 text-xl font-bold tracking-tight">Tagho Tourism</span>
+</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Explorer.html" data-page="Explorer.html">Home</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Destination.html" data-page="Destination.html">Destinations</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Pamirhighway.html" data-page="Pamirhighway.html">Tours</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="SpecLocations.html" data-page="SpecLocations.html">Explore</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="TravelInfo.html" data-page="TravelInfo.html">Travel Guide</a>
+</nav>
+<div class="flex items-center gap-3">
+<a href="TripPlanner.html" class="hidden sm:inline-flex bg-primary text-white px-5 py-2.5 rounded-xl text-sm font-bold shadow-lg shadow-primary/20 hover:bg-primary-dark transition-all no-underline">Plan Your Trip</a>
+<button id="menu-toggle" class="md:hidden flex items-center justify-center rounded-lg h-10 w-10 bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<nav id="mobile-menu" class="hidden md:hidden mt-4 pb-4 border-t border-slate-100 pt-4 flex flex-col gap-4">
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Explorer.html">Home</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Destination.html">Destinations</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Pamirhighway.html">Tours</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="SpecLocations.html">Explore</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="TravelInfo.html">Travel Guide</a>
+<a class="text-primary text-sm font-bold" href="TripPlanner.html">Plan Your Trip</a>
+</nav>
+</header>
+
+<main class="flex-1 flex flex-col items-center">
+<div class="w-full max-w-[1200px] px-4 md:px-10 py-8 space-y-12">
+<section class="@container">
+<div class="relative overflow-hidden rounded-3xl min-h-[450px] flex items-end group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Majestic snow-capped Pamir mountains at sunrise" style="background-image: linear-gradient(to top, rgba(16, 30, 34, 0.8) 0%, rgba(16, 30, 34, 0) 60%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuBCijwZbXnYFR4TlscFlMm7ytX5eCPo4zRwcmqe9DP1SlXLtjJXEyurc1Ug2WfjgSgXzZOdmTsFTUsB8i8guhRDuqO2hoUjK8wwjof84krqjak4lyaNrAaJrT5WpfVjn02oWpzIDkdROMEXK8ph8KDilbOYoQa5uYL_fxyeRsFAm1DGwY0PMDkduG-uyeEur6pq94OcvAzbJehfDO6An-ik9kr7rjQ6DSeGZJZkKe0CkVdNuaf9Kfa6dw1bhnx6uM2fQXSKstzhkEE');"></div>
+<div class="relative p-8 md:p-12 w-full max-w-3xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent-gold/20 border border-accent-gold/30 text-accent-gold text-xs font-bold uppercase tracking-wider mb-4">
+<span class="material-symbols-outlined text-sm">wb_sunny</span> Sunrise at the Pamirs
+</div>
+<h1 class="text-white text-4xl md:text-6xl font-bold leading-tight mb-4">Discover the Heart of the Wakhan Valley</h1>
+<p class="text-slate-200 text-lg md:text-xl font-light mb-8 max-w-xl">Journey through ancient Silk Road fortresses, healing thermal springs, and the timeless culture of the Pamiri people.</p>
+<div class="flex flex-wrap gap-4">
+<button class="px-8 py-3 bg-primary text-white font-bold rounded-xl hover:bg-primary/90 transition-all flex items-center gap-2">
+Start Exploring <span class="material-symbols-outlined">explore</span>
+</button>
+<button class="px-8 py-3 bg-white/10 backdrop-blur-md text-white border border-white/20 font-bold rounded-xl hover:bg-white/20 transition-all">
+Watch Video
+</button>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="flex items-end justify-between mb-6">
+<div>
+<h2 class="text-2xl font-bold text-slate-900">Featured Experiences</h2>
+<p class="text-slate-500">Hand-picked journeys through the valley</p>
+</div>
+</div>
+<div class="relative group/carousel">
+<button id="experience-scroll-left" type="button" class="z-20 flex size-11 rounded-full border border-slate-200 bg-white shadow-lg items-center justify-center absolute -left-3 sm:left-0 top-[180px] hover:bg-slate-50 transition-all text-slate-700 hover:scale-105">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button id="experience-scroll-right" type="button" class="z-20 flex size-11 rounded-full border border-slate-200 bg-white shadow-lg items-center justify-center absolute -right-3 sm:right-0 top-[180px] hover:bg-slate-50 transition-all text-slate-700 hover:scale-105">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+<div id="experience-scroller" class="flex overflow-x-auto gap-6 no-scrollbar pb-4 px-6 scroll-smooth">
+<button type="button" class="flex-none w-72 md:w-80 group cursor-pointer bg-transparent border-0 p-0 text-left focus:outline-none focus:ring-2 focus:ring-primary/30" data-experience-id="yamchun-fortress">
+<div class="relative h-96 rounded-2xl overflow-hidden mb-4 shadow-sm">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Ancient stone fortress on a high rocky cliff" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDZobZe8EUVSEz_Q1IIXn_6cdEYGXwzIRU1hiXgYmhWrj2tO6CCl7iBl1rTQnzxCLLlvjW1PNE9FZr69NPM0sol1JpipXmNV7zJBF_lLb8BlxW8CT-CKM3hMAnIseN8hYg3w5QzeK5QgICgUCjbF8tqwV8PrMWJCvw3NLq0yXwfBBK4uodkDrzhXwBfmxz9iCkERLNgL39g659dVkuwMLscBXN3y_oVkLFHNVxYW8-sxlaiFqcu0ynmdXjBv2oFj0JJjYHKBoRNOFk');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute top-4 left-4 px-3 py-1 bg-accent-emerald text-white text-[10px] font-bold uppercase rounded-lg">Historical Site</div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-xl font-bold">Yamchun Fortress</h3>
+<p class="text-sm text-slate-300">Guardians of the Silk Road</p>
+</div>
+</div>
+</button>
+<button type="button" class="flex-none w-72 md:w-80 group cursor-pointer bg-transparent border-0 p-0 text-left focus:outline-none focus:ring-2 focus:ring-primary/30" data-experience-id="bibi-fatima-springs">
+<div class="relative h-96 rounded-2xl overflow-hidden mb-4 shadow-sm">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Natural thermal pool with steaming water in mountains" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDYTqM0aSJeZtT1D6x7HQejX5j-u93JjeVs2I1iKkTATMBczobZNYNANjlovbniVhQg_qEShdpq3pkTOOQDRcWrczEElolftFq9M2DE6lLBE11wpJxV61KRaQk-zZG7BaCMe_X3VxZzvWKt4-jJFDJTJETvKJ9sbWVNvtEhgCaSyfXW5gpfkbyqCIFg1ObFzPwO1gyr__Lawntz3Z7fMCuCiI5g4FKEun_s1iFsFK3y6wKMwM2zhYqi2kXZAoG02KSadRlUHwBTwOQ');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute top-4 left-4 px-3 py-1 bg-primary text-white text-[10px] font-bold uppercase rounded-lg">Wellness</div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-xl font-bold">Bibi Fatima Springs</h3>
+<p class="text-sm text-slate-300">Sacred healing waters</p>
+</div>
+</div>
+</button>
+<button type="button" class="flex-none w-72 md:w-80 group cursor-pointer bg-transparent border-0 p-0 text-left focus:outline-none focus:ring-2 focus:ring-primary/30" data-experience-id="khargush-pass">
+<div class="relative h-96 rounded-2xl overflow-hidden mb-4 shadow-sm">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="High mountain pass with winding paths" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAAuZFyCFiv003Dvqpg43hJzwxjwHQ4UAUN3ljRtYiav_3d0S06pWUbnoyhnC93vtgCTP1QhRsZd5C7EOUrWfNr6-Q4seDx4W4zxHj56kRQge-5Z0zCFHhdD-NelizzrrNkJ2pXk-tnh74JWSAHVv5ps-g8m1FX4SKGavHP0aiKT5N57T_cB-q9buSnNML549FG4mhfw09XcWi1fCLm_6wBSKyMngYtSwGN0wIUQEb-NRP8TenKIK0Q5s7je2UZi5e340g_hTjOtIU');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute top-4 left-4 px-3 py-1 bg-slate-800 text-white text-[10px] font-bold uppercase rounded-lg">Adventure</div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-xl font-bold">Khargush Pass</h3>
+<p class="text-sm text-slate-300">Where the plateau meets the sky</p>
+</div>
+</div>
+</button>
+<button type="button" class="flex-none w-72 md:w-80 group cursor-pointer bg-transparent border-0 p-0 text-left focus:outline-none focus:ring-2 focus:ring-primary/30" data-experience-id="langar-petroglyphs">
+<div class="relative h-96 rounded-2xl overflow-hidden mb-4 shadow-sm">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Ancient rock art petroglyphs in the Wakhan Valley" style="background-image: url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=80');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute top-4 left-4 px-3 py-1 bg-accent-emerald text-white text-[10px] font-bold uppercase rounded-lg">Heritage</div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-xl font-bold">Langar Rock Art</h3>
+<p class="text-sm text-slate-300">Caravan stop & ancient petroglyphs</p>
+</div>
+</div>
+</button>
+<button type="button" class="flex-none w-72 md:w-80 group cursor-pointer bg-transparent border-0 p-0 text-left focus:outline-none focus:ring-2 focus:ring-primary/30" data-experience-id="pamiri-hospitality">
+<div class="relative h-96 rounded-2xl overflow-hidden mb-4 shadow-sm">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A Pamiri family welcoming guests with tea in the mountains" style="background-image: url('https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1600&q=80');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute top-4 left-4 px-3 py-1 bg-primary text-white text-[10px] font-bold uppercase rounded-lg">Culture</div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-xl font-bold">Pamiri Hospitality</h3>
+<p class="text-sm text-slate-300">Tea, stories, and open-door warmth</p>
+</div>
+</div>
+</button>
+<button type="button" class="flex-none w-72 md:w-80 group cursor-pointer bg-transparent border-0 p-0 text-left focus:outline-none focus:ring-2 focus:ring-primary/30" data-experience-id="garm-chashma-hot-springs">
+<div class="relative h-96 rounded-2xl overflow-hidden mb-4 shadow-sm">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Steaming hot springs pools in a Pamir mountain landscape" style="background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=80');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute top-4 left-4 px-3 py-1 bg-primary text-white text-[10px] font-bold uppercase rounded-lg">Wellness</div>
+<div class="absolute bottom-4 left-4 text-white">
+<h3 class="text-xl font-bold">Garm Chashma Springs</h3>
+<p class="text-sm text-slate-300">Mineral pools & natural travertine</p>
+</div>
+</div>
+</button>
+</div>
+</div>
+
+<div id="experience-modal" class="hidden fixed inset-0 z-50 items-center justify-center bg-black/50 backdrop-blur-sm p-4 overflow-y-auto">
+<div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl my-auto">
+<div class="p-6 border-b border-slate-100 flex items-start justify-between gap-4">
+<div>
+<span id="experience-modal-badge" class="inline-flex px-3 py-1 bg-primary/10 text-primary text-[11px] font-bold uppercase rounded-full tracking-wider">Experience</span>
+<h3 id="experience-modal-title" class="text-2xl font-bold text-slate-900 mt-3">Title</h3>
+<p id="experience-modal-location" class="text-slate-500 mt-1">Location</p>
+<p id="experience-modal-subtitle" class="text-slate-700 mt-3 font-semibold">Subtitle</p>
+</div>
+<button id="experience-modal-close" type="button" class="h-11 w-11 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-6 space-y-5">
+<div id="experience-modal-image" class="h-56 rounded-2xl bg-slate-200 bg-cover bg-center"></div>
+<div class="flex flex-wrap gap-3">
+<div class="bg-slate-50 border border-slate-100 rounded-2xl px-4 py-3">
+<p class="text-[11px] uppercase tracking-widest text-slate-400 font-bold">Duration</p>
+<p id="experience-modal-duration" class="text-sm font-bold text-slate-900 mt-1">—</p>
+</div>
+<div class="bg-slate-50 border border-slate-100 rounded-2xl px-4 py-3">
+<p class="text-[11px] uppercase tracking-widest text-slate-400 font-bold">Difficulty</p>
+<p id="experience-modal-difficulty" class="text-sm font-bold text-slate-900 mt-1">—</p>
+</div>
+</div>
+<p id="experience-modal-description" class="text-slate-600 leading-relaxed">Description</p>
+<div>
+<p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-3">Highlights</p>
+<ul id="experience-modal-highlights" class="space-y-2 text-slate-700"></ul>
+</div>
+</div>
+</div>
+</div>
+
+</section>
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm flex flex-col justify-center">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-accent-emerald text-3xl">menu_book</span>
+<h2 class="text-2xl font-bold text-slate-900">Cultural Etiquette</h2>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start gap-4">
+<div class="size-8 flex-none rounded-full bg-accent-emerald/10 text-accent-emerald flex items-center justify-center font-bold">1</div>
+<p class="text-slate-600 leading-relaxed"><strong class="text-slate-900">Right Hand Rule:</strong> Always use your right hand when shaking hands or giving/receiving items, especially food.</p>
+</li>
+<li class="flex items-start gap-4">
+<div class="size-8 flex-none rounded-full bg-accent-emerald/10 text-accent-emerald flex items-center justify-center font-bold">2</div>
+<p class="text-slate-600 leading-relaxed"><strong class="text-slate-900">The Pamiri House:</strong> Every part of a traditional house is symbolic. Never sit with your back to the five pillars.</p>
+</li>
+<li class="flex items-start gap-4">
+<div class="size-8 flex-none rounded-full bg-accent-emerald/10 text-accent-emerald flex items-center justify-center font-bold">3</div>
+<p class="text-slate-600 leading-relaxed"><strong class="text-slate-900">Photography:</strong> Always ask for permission before taking portraits of locals, particularly elders.</p>
+</li>
+</ul>
+</div>
+<div class="relative overflow-hidden rounded-3xl group h-[400px]">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Portrait of a smiling Pamiri elder in traditional clothing" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBxA-DmGOkslylGSxR5Ww9tLKYg8-wbijMOi1LlM_n2dHWVsVGc2v3RrwANkSYdXbhSx9m1YEJJnneJvbzhJ8mrOk90aMWY0pnxxQsQ-onafX1Ct4wa6fVJhzhLBUyVVnjqvBd1aiojrcrjgsY-Fm5rpRH39cPHQ4GiDRRdD8t4JvZ_WaF0k6DHjBzw6BiMUaztPdj8fnLA1u9WKehgAVOS42SrPszUp75VAQnDDkss8d7Kl0PRCuCHfk36xEv-xyfhldFcWYrVi4A');"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-accent-gold/40 to-transparent"></div>
+<div class="absolute bottom-8 left-8 right-8 bg-white/90 backdrop-blur-md p-6 rounded-2xl border-l-4 border-accent-gold">
+<span class="material-symbols-outlined text-accent-gold text-4xl mb-2">format_quote</span>
+<p class="text-slate-800 text-lg italic mb-2">"A guest is a gift from God. Our home is your home, and our bread is yours to share."</p>
+<p class="text-slate-500 font-bold text-sm">— Pamiri Proverb</p>
+</div>
+</div>
+</section>
+<section class="bg-slate-900 rounded-3xl overflow-hidden p-8 md:p-12 relative">
+<div class="relative z-10 flex flex-col md:flex-row items-center gap-12">
+<div class="flex-1 text-center md:text-left">
+<h2 class="text-white text-3xl font-bold mb-4">Interactive Heritage Map</h2>
+<p class="text-slate-400 mb-8 text-lg">Pinpoint the exact locations of petroglyphs, shrines, and caravan stops across the Wakhan corridor.</p>
+<button class="bg-primary hover:bg-primary/90 text-white font-bold px-8 py-4 rounded-xl flex items-center gap-2 mx-auto md:mx-0 transition-all">
+<span class="material-symbols-outlined">map</span> Launch Map Explorer
+</button>
+</div>
+<div class="flex-1 w-full max-w-md bg-white/5 rounded-2xl p-4 border border-white/10">
+<div class="aspect-video bg-slate-800 rounded-xl overflow-hidden relative" data-location="Wakhan Valley" style="background-image: url('https://source.unsplash.com/1200x600/?pamir,mountains,landscape&sig=7'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 opacity-40 bg-[radial-gradient(circle,rgba(13,185,242,0.3)_1px,transparent_1px)] bg-[length:20px_20px]"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-6xl animate-pulse">location_on</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var scroller = document.getElementById("experience-scroller");
+  var leftBtn = document.getElementById("experience-scroll-left");
+  var rightBtn = document.getElementById("experience-scroll-right");
+  if (scroller && leftBtn) {
+    leftBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      scroller.scrollBy({ left: -340, behavior: "smooth" });
+    });
+  }
+  if (scroller && rightBtn) {
+    rightBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      scroller.scrollBy({ left: 340, behavior: "smooth" });
+    });
+  }
+
+  var modal = document.getElementById("experience-modal");
+  var closeBtn = document.getElementById("experience-modal-close");
+  var overlayEl = modal;
+
+  var badgeEl = document.getElementById("experience-modal-badge");
+  var titleEl = document.getElementById("experience-modal-title");
+  var locationEl = document.getElementById("experience-modal-location");
+  var subtitleEl = document.getElementById("experience-modal-subtitle");
+  var imageEl = document.getElementById("experience-modal-image");
+  var durationEl = document.getElementById("experience-modal-duration");
+  var difficultyEl = document.getElementById("experience-modal-difficulty");
+  var descEl = document.getElementById("experience-modal-description");
+  var highlightsEl = document.getElementById("experience-modal-highlights");
+
+  var experiences = {
+    "yamchun-fortress": {
+      category: "Historical Site",
+      title: "Yamchun Fortress",
+      location: "Yamchun village, Wakhan Valley, GBAO",
+      subtitle: "Guardians of the Silk Road",
+      duration: "Half day",
+      difficulty: "Easy–Moderate",
+      description:
+        "Perched high above the Panj River, Yamchun Fortress (also called Zamr-i Atish Parast) dates back to the 3rd century BC. Its three rings of double walls stretch 900 meters long and 400 meters wide across the clifftop. Built during the Kushan era, it guarded the Wakhan trade route for centuries—an enduring reminder of Wakhan’s strategic position on ancient trade routes.",
+      image: "https://source.unsplash.com/1200x800/?fortress,stone,wakhan&sig=101",
+      highlights: [
+        "Three concentric rings of defensive walls with over 40 watchtowers",
+        "Panoramic views across the Panj River into Afghanistan's Wakhan Corridor",
+        "One of the oldest fortifications in Central Asia, predating Islam in the region",
+        "Reachable by a 6 km side road from the main Wakhan highway"
+      ]
+    },
+    "bibi-fatima-springs": {
+      category: "Wellness",
+      title: "Bibi Fatima Springs",
+      location: "Near Yamchun village, 3,025 m elevation",
+      subtitle: "Sacred healing waters",
+      duration: "2–3 hours",
+      difficulty: "Easy",
+      description:
+        "These sacred hot springs sit at 3,025 meters near Yamchun village. The naturally heated mineral water flows through separate bathing areas for men and women. Locals believe the waters have healing properties, particularly for fertility. The setting feels otherworldly. A perfect recovery stop after a day on rough Wakhan roads.",
+      image: "https://source.unsplash.com/1200x800/?hot-springs,healing,mountains&sig=102",
+      highlights: [
+        "Natural 40 degree mineral water believed to have healing properties",
+        "Separate bathing pools carved into the mountainside for men and women",
+        "A culturally sacred site with deep local significance",
+        "Located just 1 km from Yamchun village - combine with a fortress visit"
+      ]
+    },
+    "khargush-pass": {
+      category: "Adventure",
+      title: "Khargush Pass",
+      location: "4,344 m — connecting Pamir Highway to the Wakhan Valley",
+      subtitle: "Where the plateau meets the sky",
+      duration: "Full day (part of a driving route)",
+      difficulty: "Moderate–Challenging",
+      description:
+        "Khargush Pass at 4,344 meters is the gateway between the Pamir Highway and the Wakhan Valley. The approach crosses vast, treeless steppe dotted with mirror-like salt lakes created by snowmelt. At the summit, a lone tea house serves chai. On clear days, you can see Afghanistan's Hindu Kush mountains rising to the south. The unpaved road demands a sturdy 4x4 and an experienced driver.",
+      image: "https://source.unsplash.com/1200x800/?pamir,pass,mountains&sig=103",
+      highlights: [
+        "Stunning salt-lake landscapes and desolate high-altitude steppe",
+        "Views of Afghanistan's Hindu Kush from the summit",
+        "A lone tea house at the top - the only inhabited spot for 50 km",
+        "Best experienced with a local driver who knows the unpaved routes"
+      ]
+    },
+    "langar-petroglyphs": {
+      category: "Heritage",
+      title: "Langar Rock Art",
+      location: "Langar village, Wakhan Corridor, ~3,000 m",
+      subtitle: "Caravan stop & ancient petroglyphs",
+      duration: "3–4 hours",
+      difficulty: "Easy–Moderate",
+      description:
+        "The tiny village of Langar sits at the confluence of the Pamir and Wakhan rivers, where over 6,000 ancient petroglyphs are carved into the granite cliffs above the settlement. The rock art depicts ibex, Marco Polo sheep, horsemen, and hunting scenes dating back thousands of years. Ask a local family to guide you up to the best viewing points.",
+      image: "https://source.unsplash.com/1200x800/?rock-art,caravan,cliffs&sig=104",
+      highlights: [
+        "Over 6,000 petroglyphs carved into granite cliffs above the village",
+        "Depictions of ibex, Marco Polo sheep, hunters, and horsemen",
+        "A living Wakhi village where you can stay with local families",
+        "Sacred shrines and ancient burial sites nearby"
+      ]
+    },
+    "pamiri-hospitality": {
+      category: "Culture",
+      title: "Pamiri Hospitality",
+      location: "Throughout the Wakhan Valley and GBAO region",
+      subtitle: "Tea, stories, and open-door warmth",
+      duration: "2–3 hours",
+      difficulty: "Easy",
+      description:
+        "Pamiri hospitality is legendary. In GBAO, doors are never locked. Your host will serve shirchoy (salted butter tea), fresh non bread, and whatever else the family has. Every Pamiri home is built around five symbolic pillars representing the five members of the Prophet's family. Sitting in one, listening to your host's stories while the samovar hums, is one of the most profound travel experiences in Central Asia—making this experience one of the most memorable parts of a Wakhan journey.",
+      image: "https://source.unsplash.com/1200x800/?tea,homestay,mountains&sig=105",
+      highlights: [
+        "Shirchoy (salted butter tea) and fresh non bread served on arrival",
+        "Traditional Pamiri homes built around five symbolic wooden pillars",
+        "Open-door culture - guests are considered a blessing from God",
+        "A chance to learn about Ismaili traditions and Pamiri daily life"
+      ]
+    },
+    "garm-chashma-hot-springs": {
+      category: "Wellness",
+      title: "Garm Chashma Springs",
+      location: "42 km south of Khorog, 2,325 m elevation",
+      subtitle: "Mineral pools & natural travertine",
+      duration: "2–4 hours",
+      difficulty: "Easy",
+      description:
+        "Garm Chashma's mineral-rich hot springs emerge from the earth at 50-75 degrees C, forming a spectacular 1.5 km travertine deposit as the mineral water cools and crystallizes. The bathing pools, cooled to a comfortable 38-40 degrees, are surrounded by white and orange calcium formations. A Soviet-era sanatorium still operates on site. The drive from Khorog takes about one hour through a stunning river gorge.",
+      image: "https://source.unsplash.com/1200x800/?hot-springs,travertine,mountains&sig=106",
+      highlights: [
+        "Natural hot springs reaching 75 degrees at the source",
+        "A 1.5 km travertine mineral deposit - a geological wonder",
+        "Bathing pools at a comfortable 38-40 degrees amid the formations",
+        "One hour from Khorog - an easy day trip or overnight stay"
+      ]
+    }
+  };
+
+  function openExperience(id, cardEl) {
+    var exp = experiences[id];
+    if (!exp) return;
+    if (badgeEl) badgeEl.textContent = exp.category;
+    if (titleEl) titleEl.textContent = exp.title;
+    if (locationEl) locationEl.textContent = exp.location;
+    if (subtitleEl) subtitleEl.textContent = exp.subtitle;
+    if (durationEl) durationEl.textContent = exp.duration;
+    if (difficultyEl) difficultyEl.textContent = exp.difficulty;
+    if (descEl) descEl.textContent = exp.description;
+    var cardImg = "";
+    if (cardEl) {
+      var bgDiv = cardEl.querySelector("[style*='background-image']");
+      if (bgDiv) cardImg = bgDiv.style.backgroundImage;
+    }
+    if (imageEl) imageEl.style.backgroundImage = cardImg || "url('" + exp.image + "')";
+    if (highlightsEl) {
+      highlightsEl.innerHTML = "";
+      exp.highlights.forEach(function (h) {
+        var li = document.createElement("li");
+        li.className = "flex items-start gap-3";
+        li.innerHTML =
+          '<span class="material-symbols-outlined text-primary text-base mt-0.5">check_circle</span><span class="leading-relaxed">' +
+          h +
+          "</span>";
+        highlightsEl.appendChild(li);
+      });
+    }
+
+    if (modal) {
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+  }
+
+  function closeExperienceModal() {
+    if (!modal) return;
+    modal.classList.add("hidden");
+    modal.classList.remove("flex");
+  }
+
+  document.querySelectorAll("[data-experience-id]").forEach(function (el) {
+    el.addEventListener("click", function (e) {
+      e.stopPropagation();
+      openExperience(el.getAttribute("data-experience-id"), el);
+    });
+  });
+
+  if (closeBtn) closeBtn.addEventListener("click", closeExperienceModal);
+
+  if (overlayEl) {
+    overlayEl.addEventListener("click", function (e) {
+      if (e.target === overlayEl) closeExperienceModal();
+    });
+  }
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeExperienceModal();
+  });
+});
+</script>
+
+<footer class="bg-slate-900 text-slate-400 px-6 lg:px-20 py-16">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="md:col-span-2">
+<a href="Explorer.html" class="flex items-center gap-3 text-white mb-6 no-underline">
+<span class="material-symbols-outlined text-3xl text-primary">landscape</span>
+<span class="text-xl font-bold">Tagho Tourism</span>
+</a>
+<p class="max-w-sm mb-6 leading-relaxed">The premier adventure tour operator in Tajikistan, specializing in the Gorno-Badakhshan Autonomous Region and the legendary Pamir Highway.</p>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Destinations & Tours</h4>
+<ul class="space-y-3">
+<li><a class="hover:text-primary transition-colors" href="Destination.html">Karakul Lake</a></li>
+<li><a class="hover:text-primary transition-colors" href="Wakhan.html">Wakhan Valley</a></li>
+<li><a class="hover:text-primary transition-colors" href="Murghab.html">Murghab</a></li>
+<li><a class="hover:text-primary transition-colors" href="Pamirhighway.html">Pamir Highway Tour</a></li>
+<li><a class="hover:text-primary transition-colors" href="WakhanTour.html">Wakhan Tour</a></li>
+<li><a class="hover:text-primary transition-colors" href="TravelInfo.html">Travel Guide</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Contact</h4>
+<ul class="space-y-3">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">mail</span> info@taghotourism.tj</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">phone</span> +992 93 123 4567</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">location_on</span> Khorog, Tajikistan</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-slate-800 pt-8 text-sm text-center">© 2026 Tagho Tourism. All rights reserved.</div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>

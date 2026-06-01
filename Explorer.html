@@ -1,0 +1,205 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Home | Tagho Tourism</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+body { font-family: 'Space Grotesk', sans-serif; }
+.material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+</style>
+</head>
+<body class="bg-background-light font-display text-slate-900 antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 px-6 lg:px-20 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<a href="Explorer.html" class="flex items-center gap-3 no-underline">
+<span class="material-symbols-outlined text-primary text-3xl">landscape</span>
+<span class="text-slate-900 text-xl font-bold tracking-tight">Tagho Tourism</span>
+</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Explorer.html" data-page="Explorer.html">Home</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Destination.html" data-page="Destination.html">Destinations</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Pamirhighway.html" data-page="Pamirhighway.html">Tours</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="SpecLocations.html" data-page="SpecLocations.html">Explore</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="TravelInfo.html" data-page="TravelInfo.html">Travel Guide</a>
+</nav>
+<div class="flex items-center gap-3">
+<a href="TripPlanner.html" class="hidden sm:inline-flex bg-primary text-white px-5 py-2.5 rounded-xl text-sm font-bold shadow-lg shadow-primary/20 hover:bg-primary-dark transition-all no-underline">Plan Your Trip</a>
+<button id="menu-toggle" class="md:hidden flex items-center justify-center rounded-lg h-10 w-10 bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<nav id="mobile-menu" class="hidden md:hidden mt-4 pb-4 border-t border-slate-100 pt-4 flex flex-col gap-4">
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Explorer.html">Home</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Destination.html">Destinations</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Pamirhighway.html">Tours</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="SpecLocations.html">Explore</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="TravelInfo.html">Travel Guide</a>
+<a class="text-primary text-sm font-bold" href="TripPlanner.html">Plan Your Trip</a>
+</nav>
+</header>
+
+<main class="flex-1">
+<section class="relative h-[400px] w-full flex items-end">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Breathtaking snow-capped Pamir mountains landscape" style="background-image: linear-gradient(to top, rgba(0,0,0,0.7), transparent), url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJ5DfnJhYXNR12qAR7LIyWtP_qgJ5wV3yslOFxqm1mJzon6JeBuNFAkAzDmLCrfpwl3sD8x6wGuFCSJQHWwNymab-U0JpCnfDoFFznQROmQv1Y9yps4uRghFJ_jCzv6TIlU0oENhx8h3lRGfprP7k-4qatJ2VIIts4wrL1zKuIjJ_jpqdaTzy8rL1C8_g7_Oti90pdUT5zOpmgoXnlAtyTBwbWLqWR7b5MP2eeNEKoLduqb7QN2Y1KECYLmvORzGMboJdjcxge-eY');"></div>
+<div class="relative z-10 px-6 md:px-20 pb-12 max-w-4xl">
+<span class="bg-primary text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest mb-4 inline-block">Est. 2010</span>
+<h1 class="text-white text-4xl md:text-6xl font-bold leading-tight mb-4">Our Story: Guardians of the High Pamirs</h1>
+<p class="text-slate-200 text-lg md:text-xl max-w-2xl">Born in Khorog, raised in the mountains — we are the local guides who call the Pamir home.</p>
+</div>
+</section>
+<section class="px-6 md:px-20 py-20 bg-background-light">
+<div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-3xl font-bold text-slate-900 mb-6 border-l-4 border-primary pl-4">The Roof of the World</h2>
+<p class="text-slate-600 text-lg leading-relaxed mb-6">
+The Pamir Mountains of eastern Tajikistan — known locally as "Bom-i Dunyo" (Roof of the World) — are among the least visited and most spectacular mountain ranges on Earth. Tagho Tourism was founded by a group of Pamiri guides from Khorog who saw too many travelers arrive unprepared and leave without experiencing the real Pamir. We changed that.
+                            </p>
+<p class="text-slate-600 text-lg leading-relaxed">
+We specialize in Pamir Highway expeditions, Wakhan Valley cultural tours, high-altitude trekking, and authentic homestay experiences. Every trip is led by guides who grew up in these valleys. Your travel directly sustains mountain communities through fair wages, locally sourced meals, and family-run guesthouses.
+                            </p>
+<div class="grid grid-cols-2 gap-8 mt-10">
+<div>
+<h4 class="text-4xl font-bold text-primary">15+</h4>
+<p class="text-sm font-medium text-slate-500 uppercase">Years Experience</p>
+</div>
+<div>
+<h4 class="text-4xl font-bold text-primary">200+</h4>
+<p class="text-sm font-medium text-slate-500 uppercase">Local Guides</p>
+</div>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/10 rounded-xl group-hover:bg-primary/20 transition-all"></div>
+<img alt="Group of explorers" class="relative rounded-xl shadow-2xl w-full h-96 object-cover" data-alt="Traditional Pamiri house interior with hosts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrwzZbtt7DddqX3G73albWn8rYiI9Ftnw0gSeQ8oUsAv0uqeV9xUnyN-UNQDgtZlDHoKjmu6rbm53u6c5G71tIrUoox2NfIhzvb_bDZcqh3QY-CieIjP66WnUv8RdHBgMBQscJ8VC1Ajndw_8B8l9zlImCyg9_UpESKkMZo2m2uBjkiEEtDMn9NoL5SOdL21UcrEmya89s5EzhShVPgH3xjYLkG0yp95JbAe2PgTlECKmO2paoqGS_pLPi9q2Hqm6Q3mGu3WLhdtE"/>
+</div>
+</div>
+</section>
+<section class="bg-slate-50 py-16">
+<div class="px-6 md:px-20 max-w-7xl mx-auto">
+<div class="grid md:grid-cols-3 gap-10">
+<div class="bg-white p-8 rounded-xl shadow-sm border border-slate-100 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-4">verified_user</span>
+<h3 class="text-xl font-bold mb-2">Safety First</h3>
+<p class="text-slate-500 text-sm">Every guide is trained in Wilderness First Aid and carries a satellite phone. We monitor weather and road conditions daily across all routes.</p>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-sm border border-slate-100 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-4">local_shipping</span>
+<h3 class="text-xl font-bold mb-2">Rugged Fleet</h3>
+<p class="text-slate-500 text-sm">Our fleet of 4x4 Toyota Land Cruisers is maintained in Khorog for the demanding Pamir Highway — from river crossings to 4,600 m passes.</p>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-sm border border-slate-100 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-4">eco</span>
+<h3 class="text-xl font-bold mb-2">100% Local</h3>
+<p class="text-slate-500 text-sm">Fully owned and operated by Pamiri locals from the GBAO region. When you travel with us, your money stays in the mountain economy.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="px-6 md:px-20 py-24 bg-white">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-slate-900 mb-4">Meet Your Expert Guides</h2>
+<div class="h-1 w-20 bg-primary mx-auto rounded-full"></div>
+<p class="text-slate-500 mt-4 max-w-2xl mx-auto">Our guides aren't just experts in navigation; they are storytellers, historians, and friends who know every secret peak of the Pamirs.</p>
+</div>
+<div class="grid md:grid-cols-4 gap-8">
+<div class="group">
+<div class="relative overflow-hidden rounded-xl mb-4">
+<img class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Portrait of a smiling professional male guide" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3Bi0SR9-z_fASDd393zjmsYP9d0g_9-Au0pheuvPlig-q6IKLk7Fq23EJ_Bc0I2OGIJkBPzBQzSIoDuDhheFsLndWE5R6jzpiwzSUWk4EEWAKBozxy7mtWT_qx2HXUwxYTUZr4S385-2uu1DG5VFywdcFDYQDJ9nHmiasBcz7b7stIw-fdokPsW1fPSy05mH2FBp-HyqqQLQBar4DOXbmeBmuxiCm5_Hzr91Ber_grJGHGl4B7aXCGYhuhavUUDRY7oww-jclbRI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-white text-sm font-medium">Born in Ishkashim, 14 years guiding treks across the Wakhan Valley and Eastern Pamirs.</p>
+</div>
+</div>
+<h4 class="text-lg font-bold text-slate-900">Alisher Bek</h4>
+<p class="text-primary font-medium text-sm">Lead Mountain Guide</p>
+</div>
+<div class="group">
+<div class="relative overflow-hidden rounded-xl mb-4">
+<img class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Portrait of an experienced female cultural guide" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5MtdNcVDO0Czpc2ZJltQ3a3HB4MEtfX-gapR6S2qRvwIg6roxLNriA-Oz09L8Ld3sMSE-Bd7i6Evp_FsDXFmGoe8NF9gcxxRqNZ_ZdLl8RsswmEIqr8VnmdlklJeNBG1GKm9fbyS7A6WZ2Xj-lGnnILY0835iXfNie2OwmRVyqgc59Y8i_E1SHmQi4BOS2wVbbvNLNf0-n7fbxOvL7wbc09c3nN2jnunTaXjVVwvS_tVzWjSs-t5gKcBbst8mPYdejC7cC10B7tI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-white text-sm font-medium">A Shughni-speaking historian who brings the stories of Pamiri houses and Ismaili traditions to life.</p>
+</div>
+</div>
+<h4 class="text-lg font-bold text-slate-900">Zahra Gul</h4>
+<p class="text-primary font-medium text-sm">Cultural Heritage Guide</p>
+</div>
+<div class="group">
+<div class="relative overflow-hidden rounded-xl mb-4">
+<img class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Portrait of a male expedition logistics driver" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7AJ9s-0glxgbNmsbGu6Lp18BqcGKMYuWvsHn9Xc-FlAVR-vKDyqmYqFCtTtgSrfpJ7ja-sytbpYbmGwxHjeW6gj3kQVqnjoeJSG05RKmSE28rKvPv0arZ194ia_iKSoKxyu4i1CJlAwwvD2IfDjYDtVmzAvLM9CVqpVLX5ZxRRwsagl6lonP_bOzeUOvFHFKQqO-izMbNJE3rHP_-O58gaZfNxiTqEioT6O59sMBN6DldYu5rrH-EHWW9cwNsV7f3mE6bUINPU-o"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-white text-sm font-medium">Over 600 Pamir Highway crossings. Knows every pothole between Khorog and Osh.</p>
+</div>
+</div>
+<h4 class="text-lg font-bold text-slate-900">Rustam Mirzo</h4>
+<p class="text-primary font-medium text-sm">Expedition Driver & Logistics</p>
+</div>
+<div class="group">
+<div class="relative overflow-hidden rounded-xl mb-4">
+<img class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Portrait of a female adventure tour coordinator" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkXBiEsSSt5R1o7q1pLIFcU8TIr54YYhv9iWcTw6Y_n-cknZnRVGRFKBUg0Aea4lpLZTIvN6Rt33KbcSyWcaAzQK_0XEtWhitIebgfirpxJs5Hl3PRtGVWfeckgyut8L70TbmKIP-4IdYJyWNnEtXEbMcw1Vn2R_HSFz5hWFfpApuJaaE4JSinkFH3RH8R2Q5fM4Q2H8DwsRCvwdTzyyCRyOB0bdIIvAvrUMGiOe90ePpxYBVBVMTn7uHYBDuQ2KKPzyyNkzaOy9s"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-white text-sm font-medium">Coordinates all homestay bookings and ensures every guest feels like family.</p>
+</div>
+</div>
+<h4 class="text-lg font-bold text-slate-900">Nargis Ayubi</h4>
+<p class="text-primary font-medium text-sm">Guest Experience Manager</p>
+</div>
+</div>
+</section>
+<section class="px-6 md:px-20 py-20 bg-accent-soft">
+<div class="max-w-4xl mx-auto text-center">
+<h2 class="text-3xl font-bold text-slate-900 mb-6">Ready to see the Roof of the World?</h2>
+<p class="text-slate-600 text-lg mb-10">Our team in Khorog is ready to help you plan a journey that fits your pace, interests, and comfort level.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-primary text-white font-bold py-4 px-10 rounded-lg hover:shadow-xl transition-all">Download Brochure</button>
+<button class="bg-white border-2 border-primary text-primary font-bold py-4 px-10 rounded-lg hover:bg-primary hover:text-white transition-all">Schedule a Call</button>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="bg-slate-900 text-slate-400 px-6 lg:px-20 py-16">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="md:col-span-2">
+<a href="Explorer.html" class="flex items-center gap-3 text-white mb-6 no-underline">
+<span class="material-symbols-outlined text-3xl text-primary">landscape</span>
+<span class="text-xl font-bold">Tagho Tourism</span>
+</a>
+<p class="max-w-sm mb-6 leading-relaxed">The premier adventure tour operator in Tajikistan, specializing in the Gorno-Badakhshan Autonomous Region and the legendary Pamir Highway.</p>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Destinations & Tours</h4>
+<ul class="space-y-3">
+<li><a class="hover:text-primary transition-colors" href="Destination.html">Karakul Lake</a></li>
+<li><a class="hover:text-primary transition-colors" href="Wakhan.html">Wakhan Valley</a></li>
+<li><a class="hover:text-primary transition-colors" href="Murghab.html">Murghab</a></li>
+<li><a class="hover:text-primary transition-colors" href="Pamirhighway.html">Pamir Highway Tour</a></li>
+<li><a class="hover:text-primary transition-colors" href="WakhanTour.html">Wakhan Tour</a></li>
+<li><a class="hover:text-primary transition-colors" href="TravelInfo.html">Travel Guide</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Contact</h4>
+<ul class="space-y-3">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">mail</span> info@taghotourism.tj</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">phone</span> +992 93 123 4567</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">location_on</span> Khorog, Tajikistan</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-slate-800 pt-8 text-sm text-center">© 2026 Tagho Tourism. All rights reserved.</div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>

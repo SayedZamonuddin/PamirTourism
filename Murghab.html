@@ -1,0 +1,237 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Murghab | Tagho Tourism</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+body { font-family: 'Space Grotesk', sans-serif; }
+.material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+</style>
+</head>
+<body class="bg-background-light font-display text-slate-900 antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 px-6 lg:px-20 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<a href="Explorer.html" class="flex items-center gap-3 no-underline">
+<span class="material-symbols-outlined text-primary text-3xl">landscape</span>
+<span class="text-slate-900 text-xl font-bold tracking-tight">Tagho Tourism</span>
+</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Explorer.html" data-page="Explorer.html">Home</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Destination.html" data-page="Destination.html">Destinations</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Pamirhighway.html" data-page="Pamirhighway.html">Tours</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="SpecLocations.html" data-page="SpecLocations.html">Explore</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="TravelInfo.html" data-page="TravelInfo.html">Travel Guide</a>
+</nav>
+<div class="flex items-center gap-3">
+<a href="TripPlanner.html" class="hidden sm:inline-flex bg-primary text-white px-5 py-2.5 rounded-xl text-sm font-bold shadow-lg shadow-primary/20 hover:bg-primary-dark transition-all no-underline">Plan Your Trip</a>
+<button id="menu-toggle" class="md:hidden flex items-center justify-center rounded-lg h-10 w-10 bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<nav id="mobile-menu" class="hidden md:hidden mt-4 pb-4 border-t border-slate-100 pt-4 flex flex-col gap-4">
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Explorer.html">Home</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Destination.html">Destinations</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Pamirhighway.html">Tours</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="SpecLocations.html">Explore</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="TravelInfo.html">Travel Guide</a>
+<a class="text-primary text-sm font-bold" href="TripPlanner.html">Plan Your Trip</a>
+</nav>
+</header>
+
+<main class="flex-1 mx-auto w-full max-w-7xl px-6 md:px-20 py-8">
+<section class="relative mb-12 overflow-hidden rounded-3xl">
+<div class="aspect-[21/9] w-full bg-slate-200 bg-cover bg-center transition-transform duration-700 hover:scale-105" style="background-image: linear-gradient(to bottom, rgba(0,0,0,0) 40%, rgba(0,0,0,0.6) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJ5DfnJhYXNR12qAR7LIyWtP_qgJ5wV3yslOFxqm1mJzon6JeBuNFAkAzDmLCrfpwl3sD8x6wGuFCSJQHWwNymab-U0JpCnfDoFFznQROmQv1Y9yps4uRghFJ_jCzv6TIlU0oENhx8h3lRGfprP7k-4qatJ2VIIts4wrL1zKuIjJ_jpqdaTzy8rL1C8_g7_Oti90pdUT5zOpmgoXnlAtyTBwbWLqWR7b5MP2eeNEKoLduqb7QN2Y1KECYLmvORzGMboJdjcxge-eY');">
+</div>
+<div class="absolute bottom-0 left-0 p-8 md:p-12">
+<nav class="mb-4 flex items-center gap-2 text-sm font-medium text-white/80">
+<span>Central Asia</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span>Tajikistan</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span>Eastern Pamirs</span>
+</nav>
+<h1 class="text-4xl md:text-6xl font-bold tracking-tight text-white">Murghab</h1>
+<p class="mt-2 text-lg text-white/90 max-w-2xl">The highest town in the former Soviet Union and gateway to the wild Eastern Pamir plateau.</p>
+</div>
+</section>
+<section class="grid grid-cols-1 gap-6 md:grid-cols-3 mb-16">
+<div class="flex flex-col gap-3 rounded-2xl border border-primary/10 bg-white p-8 shadow-sm">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined">map</span>
+</div>
+<div>
+<p class="text-sm font-medium text-slate-500 uppercase tracking-wider">Region</p>
+<p class="text-2xl font-bold text-slate-900">Murghab, GBAO</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-2xl border border-primary/10 bg-white p-8 shadow-sm">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined">height</span>
+</div>
+<div>
+<p class="text-sm font-medium text-slate-500 uppercase tracking-wider">Altitude</p>
+<p class="text-2xl font-bold text-slate-900">3,612m ASL</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-2xl border border-primary/10 bg-white p-8 shadow-sm">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<div>
+<p class="text-sm font-medium text-slate-500 uppercase tracking-wider">Population</p>
+<p class="text-2xl font-bold text-slate-900">~4,000</p>
+</div>
+</div>
+</section>
+<div class="grid grid-cols-1 gap-12 lg:grid-cols-3">
+<div class="lg:col-span-2 space-y-16">
+<section>
+<h2 class="mb-8 text-3xl font-bold tracking-tight text-slate-900">Town Highlights</h2>
+<div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+<div class="group flex flex-col gap-4 rounded-2xl border border-transparent bg-slate-50 p-6 transition-all hover:border-primary/20 hover:bg-white hover:shadow-xl">
+<span class="material-symbols-outlined text-primary text-3xl">store</span>
+<h3 class="text-xl font-bold text-slate-900">Murghab Bazaar</h3>
+<p class="text-slate-600 leading-relaxed">The main bazaar stocks everything from Chinese goods to yak wool. Stock up on supplies here as there is nothing further east until the Kyrgyz border. The Saturday market brings Kyrgyz herders from surrounding valleys.</p>
+</div>
+<div class="group flex flex-col gap-4 rounded-2xl border border-transparent bg-slate-50 p-6 transition-all hover:border-primary/20 hover:bg-white hover:shadow-xl">
+<span class="material-symbols-outlined text-primary text-3xl">terrain</span>
+<h3 class="text-xl font-bold text-slate-900">Ak-Baital Pass</h3>
+<p class="text-slate-600 leading-relaxed">At 4,655 m, this is the highest point on the entire Pamir Highway and the highest road pass in the former Soviet Union. The barren moonscape at the top is hauntingly beautiful.</p>
+</div>
+<div class="group flex flex-col gap-4 rounded-2xl border border-transparent bg-slate-50 p-6 transition-all hover:border-primary/20 hover:bg-white hover:shadow-xl">
+<span class="material-symbols-outlined text-primary text-3xl">pets</span>
+<h3 class="text-xl font-bold text-slate-900">Marco Polo Sheep</h3>
+<p class="text-slate-600 leading-relaxed">The Eastern Pamirs are the prime habitat of the Marco Polo sheep, the world's largest wild sheep with horns up to 140 cm. Local guides know the best observation valleys east of Murghab.</p>
+</div>
+<div class="group flex flex-col gap-4 rounded-2xl border border-transparent bg-slate-50 p-6 transition-all hover:border-primary/20 hover:bg-white hover:shadow-xl">
+<span class="material-symbols-outlined text-primary text-3xl">cottage</span>
+<h3 class="text-xl font-bold text-slate-900">Kyrgyz Yurt Camps</h3>
+<p class="text-slate-600 leading-relaxed">The plateau around Murghab is dotted with Kyrgyz yurt camps. Community-based tourism programs let you stay with herding families, ride horses across the steppe, and taste fresh kymyz (fermented mare's milk).</p>
+</div>
+</div>
+</section>
+<section class="rounded-3xl bg-slate-900 p-8 text-white md:p-12">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">info</span>
+<h2 class="text-2xl font-bold tracking-tight">Practical Notes</h2>
+</div>
+<ul class="grid grid-cols-1 gap-6 md:grid-cols-2">
+<li class="flex gap-4">
+<span class="text-primary mt-1 text-xl font-bold">01</span>
+<p class="text-slate-300">Murghab has the only ATM in the Eastern Pamirs, but it is unreliable. Bring enough cash (Somoni + USD) from Khorog or Dushanbe.</p>
+</li>
+<li class="flex gap-4">
+<span class="text-primary mt-1 text-xl font-bold">02</span>
+<p class="text-slate-300">Cell coverage: Tcell works in town but signals drop completely outside. Wi-Fi is available at some guesthouses.</p>
+</li>
+<li class="flex gap-4">
+<span class="text-primary mt-1 text-xl font-bold">03</span>
+<p class="text-slate-300">Fuel is expensive and sometimes scarce. If self-driving, carry jerry cans and fill up whenever possible.</p>
+</li>
+<li class="flex gap-4">
+<span class="text-primary mt-1 text-xl font-bold">04</span>
+<p class="text-slate-300">The population is predominantly ethnic Kyrgyz, not Tajik. Cultural customs differ from western GBAO. Learn a few Kyrgyz greetings.</p>
+</li>
+</ul>
+</section>
+</div>
+<aside class="space-y-8">
+<div class="rounded-3xl border border-primary/10 bg-white p-8 shadow-sm">
+<h2 class="mb-6 text-xl font-bold text-slate-900">How to get there</h2>
+<div class="space-y-6">
+<div class="relative pl-8">
+<div class="absolute left-0 top-1 h-3 w-3 rounded-full bg-primary"></div>
+<div class="absolute left-[5px] top-4 h-full w-[2px] bg-primary/10"></div>
+<h4 class="font-bold text-slate-900">From Khorog</h4>
+<p class="text-sm text-slate-600">8-10 hour drive east via the Pamir Highway (M41). The road climbs from 2,200 m to over 4,000 m. Shared taxis depart daily from the bazaar.</p>
+</div>
+<div class="relative pl-8">
+<div class="absolute left-0 top-1 h-3 w-3 rounded-full bg-primary"></div>
+<div class="absolute left-[5px] top-4 h-full w-[2px] bg-primary/10"></div>
+<h4 class="font-bold text-slate-900">From Osh (Kyrgyzstan)</h4>
+<p class="text-sm text-slate-600">Cross the Kyzyl-Art Pass (4,280 m) at the border. Shared transport available but infrequent. Arrange in advance through your guesthouse.</p>
+</div>
+<div class="relative pl-8 pb-4">
+<div class="absolute left-0 top-1 h-3 w-3 rounded-full bg-primary"></div>
+<h4 class="font-bold text-slate-900">Via Wakhan Valley</h4>
+<p class="text-sm text-slate-600">From Langar, cross Khargush Pass (4,344 m) through Alichur to Murghab. Unpaved roads; 4x4 required.</p>
+</div>
+</div>
+</div>
+<div class="rounded-3xl bg-primary/5 p-8 border border-primary/10">
+<h3 class="mb-4 text-lg font-bold text-slate-900">Day Trips from Murghab</h3>
+<div class="space-y-4 text-sm text-slate-600">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-lg mt-0.5">water</span>
+<div>
+<p class="font-bold text-slate-900">Karakul Lake</p>
+<p>75 km south on the M41. A meteorite crater lake at 3,914 m with Kyrgyz yurt stays.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-lg mt-0.5">landscape</span>
+<div>
+<p class="font-bold text-slate-900">Rangkul Lake</p>
+<p>A remote salt lake 60 km east, near the Chinese border. Flamingos visit in summer.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-lg mt-0.5">hiking</span>
+<div>
+<p class="font-bold text-slate-900">Peak Engels (6,507 m)</p>
+<p>Base camp treks available for experienced mountaineers. Permits required.</p>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+
+<footer class="bg-slate-900 text-slate-400 px-6 lg:px-20 py-16">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="md:col-span-2">
+<a href="Explorer.html" class="flex items-center gap-3 text-white mb-6 no-underline">
+<span class="material-symbols-outlined text-3xl text-primary">landscape</span>
+<span class="text-xl font-bold">Tagho Tourism</span>
+</a>
+<p class="max-w-sm mb-6 leading-relaxed">The premier adventure tour operator in Tajikistan, specializing in the Gorno-Badakhshan Autonomous Region and the legendary Pamir Highway.</p>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Destinations & Tours</h4>
+<ul class="space-y-3">
+<li><a class="hover:text-primary transition-colors" href="Destination.html">Karakul Lake</a></li>
+<li><a class="hover:text-primary transition-colors" href="Wakhan.html">Wakhan Valley</a></li>
+<li><a class="hover:text-primary transition-colors" href="Murghab.html">Murghab</a></li>
+<li><a class="hover:text-primary transition-colors" href="Pamirhighway.html">Pamir Highway Tour</a></li>
+<li><a class="hover:text-primary transition-colors" href="WakhanTour.html">Wakhan Tour</a></li>
+<li><a class="hover:text-primary transition-colors" href="TravelInfo.html">Travel Guide</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Contact</h4>
+<ul class="space-y-3">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">mail</span> info@taghotourism.tj</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">phone</span> +992 93 123 4567</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">location_on</span> Khorog, Tajikistan</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-slate-800 pt-8 text-sm text-center">&copy; 2026 Tagho Tourism. All rights reserved.</div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>

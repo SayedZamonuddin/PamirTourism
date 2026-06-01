@@ -1,0 +1,252 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Travel Guide | Tagho Tourism</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+body { font-family: 'Space Grotesk', sans-serif; }
+.material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+</style>
+</head>
+<body class="bg-background-light font-display text-slate-900 antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 px-6 lg:px-20 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<a href="Explorer.html" class="flex items-center gap-3 no-underline">
+<span class="material-symbols-outlined text-primary text-3xl">landscape</span>
+<span class="text-slate-900 text-xl font-bold tracking-tight">Tagho Tourism</span>
+</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Explorer.html" data-page="Explorer.html">Home</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Destination.html" data-page="Destination.html">Destinations</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Pamirhighway.html" data-page="Pamirhighway.html">Tours</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="SpecLocations.html" data-page="SpecLocations.html">Explore</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="TravelInfo.html" data-page="TravelInfo.html">Travel Guide</a>
+</nav>
+<div class="flex items-center gap-3">
+<a href="TripPlanner.html" class="hidden sm:inline-flex bg-primary text-white px-5 py-2.5 rounded-xl text-sm font-bold shadow-lg shadow-primary/20 hover:bg-primary-dark transition-all no-underline">Plan Your Trip</a>
+<button id="menu-toggle" class="md:hidden flex items-center justify-center rounded-lg h-10 w-10 bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<nav id="mobile-menu" class="hidden md:hidden mt-4 pb-4 border-t border-slate-100 pt-4 flex flex-col gap-4">
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Explorer.html">Home</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Destination.html">Destinations</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="Pamirhighway.html">Tours</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="SpecLocations.html">Explore</a>
+<a class="text-slate-600 hover:text-primary text-sm font-semibold transition-colors" href="TravelInfo.html">Travel Guide</a>
+<a class="text-primary text-sm font-bold" href="TripPlanner.html">Plan Your Trip</a>
+</nav>
+</header>
+
+<main class="flex-1 max-w-[1200px] mx-auto w-full px-6 py-8">
+<section class="mb-12">
+<div class="relative overflow-hidden rounded-xl h-[320px] bg-slate-200" data-alt="Stunning mountain landscape of the Pamir Highway" style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.6)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuAPK_AA1lsorUaafwc5dZ142ad1R4OZlby3aohyDHBb5VXQD1BJKOWKZnlh5mPEjP2zKnZPzz8KS94gvw4XdMWofUSMNEJNYDFczAl-nOjwcwYDHEL_bwpF0mxudajKVyP9IsNnV6mHYjKNQJU9jrryjJ9VAwBSu8WV6i1ojNsayYVdaCDepf-TBz6N2qM6X4pawFc5FV_AtUSGx6LyJvYc2buTm7kg4HTSv61YjI8a0vfJKKrr4d5qCzO2ewHw0Y0aXF2UjSBlxtU'); background-size: cover; background-position: center;">
+<div class="absolute bottom-0 left-0 p-8">
+<span class="inline-block px-3 py-1 bg-primary text-white text-xs font-bold rounded-full mb-3 uppercase tracking-wider">The Ultimate Guide</span>
+<h1 class="text-white text-4xl md:text-5xl font-bold leading-tight">Navigating the Tajik Pamir</h1>
+<p class="text-slate-200 mt-2 max-w-xl">Everything you need to know before traveling the Pamir Highway — permits, altitude, gear, and local advice straight from Khorog.</p>
+</div>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<div class="lg:col-span-8 space-y-12">
+<section id="seasons">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary bg-primary/10 p-2 rounded-lg">calendar_month</span>
+<h2 class="text-2xl font-bold">Best Seasons to Visit</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="p-4 rounded-xl border border-slate-200 bg-white">
+<h3 class="font-bold text-primary mb-1">Peak Season</h3>
+<p class="text-sm font-semibold mb-2">July - August</p>
+<p class="text-xs text-slate-500 leading-relaxed">All passes open. Warm days (25°C in valleys, 10°C at altitude). The busiest period but still uncrowded. Book homestays ahead in Khorog.</p>
+</div>
+<div class="p-4 rounded-xl border border-slate-200 bg-white">
+<h3 class="font-bold text-sky-500 mb-1">Shoulder</h3>
+<p class="text-sm font-semibold mb-2">June &amp; Sept</p>
+<p class="text-xs text-slate-500 leading-relaxed">Most passes accessible but snow possible on Ak-Baital. Fewer travelers, golden autumn colors in September. Nights below 0°C above 3,500 m.</p>
+</div>
+<div class="p-4 rounded-xl border border-slate-200 bg-white">
+<h3 class="font-bold text-amber-500 mb-1">Off-Peak</h3>
+<p class="text-sm font-semibold mb-2">Oct - May</p>
+<p class="text-xs text-slate-500 leading-relaxed">Ak-Baital and Kyzyl-Art passes close. Temperatures drop to -40°C in Eastern Pamirs. Khorog accessible year-round. Winter travel only for the experienced.</p>
+</div>
+</div>
+</section>
+<section id="permits">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary bg-primary/10 p-2 rounded-lg">assignment_ind</span>
+<h2 class="text-2xl font-bold">Essential Permits</h2>
+</div>
+<div class="bg-white border border-slate-200 rounded-xl overflow-hidden">
+<div class="p-6 border-b border-slate-100 flex justify-between items-center">
+<div>
+<h3 class="font-bold">GBAO Permit</h3>
+<p class="text-sm text-slate-500">Mandatory for all foreign visitors entering Gorno-Badakhshan. Without it, you will be turned back at checkpoints.</p>
+</div>
+<span class="px-3 py-1 bg-primary/20 text-primary text-xs font-bold rounded">REQUIRED</span>
+</div>
+<div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-3">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-sky-500">check_circle</span>
+<span class="text-sm">Apply online when getting your Tajikistan e-visa — add GBAO for $20 extra</span>
+</div>
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-sky-500">check_circle</span>
+<span class="text-sm">Processing takes 2-3 business days; apply at least one week before travel</span>
+</div>
+</div>
+<div class="bg-slate-50 p-4 rounded-lg">
+<p class="text-xs font-medium uppercase text-slate-400 mb-2">Pro Tip</p>
+<p class="text-sm leading-relaxed">Print multiple copies of your passport, visa, and GBAO permit. You'll pass through 5-10 military checkpoints. Keep copies accessible — not buried in your backpack.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="safety">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary bg-primary/10 p-2 rounded-lg">health_and_safety</span>
+<h2 class="text-2xl font-bold">Altitude &amp; Safety</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="p-6 bg-rose-50 border border-rose-100 rounded-xl">
+<h3 class="font-bold text-rose-600 mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined">warning</span> Altitude Sickness
+</h3>
+<p class="text-sm text-slate-700 mb-4">You'll spend several consecutive days above 3,500 m, peaking at Ak-Baital Pass (4,655 m). Spend at least two nights in Khorog (2,200 m) to acclimatize before heading to the Eastern Pamirs.</p>
+<ul class="text-xs space-y-2 text-slate-600">
+<li>• Drink 3-4 liters of water daily at altitude</li>
+<li>• Ascend gradually — no more than 500 m sleeping elevation gain per day</li>
+<li>• Carry Diamox (acetazolamide) as prescribed by your doctor</li>
+</ul>
+</div>
+<div class="p-6 bg-primary/5 border border-primary/20 rounded-xl">
+<h3 class="font-bold text-primary mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined">map</span> Map of Key Passes
+</h3>
+<div class="w-full h-32 bg-slate-200 rounded-lg flex items-center justify-center" data-location="Tajikistan">
+<span class="material-symbols-outlined text-slate-400 text-4xl">map</span>
+</div>
+<p class="text-xs text-center mt-2 text-slate-500">Kyzyl-Art Pass (4,280 m) &amp; Ak-Baital Pass (4,655 m — highest point on the Pamir Highway)</p>
+</div>
+</div>
+</section>
+</div>
+<aside class="lg:col-span-4 space-y-8">
+<div class="p-6 bg-white border border-slate-200 rounded-xl">
+<h3 class="font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">backpack</span> Packing Essentials
+</h3>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary text-xl">check_box</span>
+<span>Water purification (Lifestraw or tablets)</span>
+</li>
+<li class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary text-xl">check_box</span>
+<span>High SPF sunscreen + lip balm (UV extreme above 4,000 m)</span>
+</li>
+<li class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary text-xl">check_box</span>
+<span>Offline maps (Maps.me or OsmAnd — no cell signal between towns)</span>
+</li>
+<li class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary text-xl">check_box</span>
+<span>Warm layers including down jacket (even in July above 4,000 m)</span>
+</li>
+<li class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary text-xl">check_box</span>
+<span>20,000 mAh+ power bank (electricity unreliable outside Khorog)</span>
+</li>
+</ul>
+<button class="w-full mt-6 py-3 bg-primary text-white font-bold rounded-lg text-sm hover:brightness-110 transition-all">Download Full List</button>
+</div>
+<div class="p-6 bg-slate-900 text-white rounded-xl">
+<h3 class="font-bold mb-4 flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined">volunteer_activism</span> Responsible Tourism
+</h3>
+<p class="text-xs text-slate-400 leading-relaxed mb-4">The Pamir ecosystem is fragile and local communities rely on sustainable practices.</p>
+<div class="space-y-4">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-sky-400 text-xl">home</span>
+<div>
+<p class="text-sm font-medium">Stay in Homestays</p>
+<p class="text-[10px] text-slate-500 uppercase">Support local families</p>
+</div>
+</div>
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-sky-400 text-xl">delete_sweep</span>
+<div>
+<p class="text-sm font-medium">Leave No Trace</p>
+<p class="text-[10px] text-slate-500 uppercase">Pack out all rubbish — no waste facilities in the Eastern Pamirs</p>
+</div>
+</div>
+</div>
+</div>
+<div class="rounded-xl overflow-hidden border border-slate-200">
+<div class="p-4 bg-slate-50 border-b border-slate-200">
+<p class="text-xs font-bold uppercase tracking-widest text-slate-500">Need a Driver?</p>
+</div>
+<div class="p-4 bg-white">
+<div class="flex items-center gap-3 mb-4">
+<div class="h-10 w-10 rounded-full bg-slate-200" data-alt="Portrait of a local Pamiri driver guide" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAY8PnrCyf1J1tuu0l_0rMqUmNzooGVlUiSA5oboOy22fq7Z3o2SYzuz6yDt0yzomIeyI99qCw4MVfhflfiA_3Ea5UHFx0EHaJUChhrqrt-mZSwIt3JprvrmQdqVRjJrSS63SO8hFQlABNcGt47jR2srF3auNtn2CQJej_wXJuyg57OE9vNf3qCQlzB9b--bIlTCAHEtdEmE6yCe4Euc4yHoTtj2X7dtO-99doHlD1FzknQQBCKHmJJQoTNDsn-bYCK4bQP8Cba4FU'); background-size: cover;"></div>
+<div>
+<p class="text-sm font-bold">Pamir Guides Network</p>
+<p class="text-xs text-sky-500">Vetted Local Drivers</p>
+</div>
+</div>
+<button class="w-full py-2 border border-primary text-primary text-sm font-bold rounded-lg hover:bg-primary/5 transition-colors">Contact Network</button>
+</div>
+</div>
+</aside>
+</div>
+</main>
+
+<footer class="bg-slate-900 text-slate-400 px-6 lg:px-20 py-16">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="md:col-span-2">
+<a href="Explorer.html" class="flex items-center gap-3 text-white mb-6 no-underline">
+<span class="material-symbols-outlined text-3xl text-primary">landscape</span>
+<span class="text-xl font-bold">Tagho Tourism</span>
+</a>
+<p class="max-w-sm mb-6 leading-relaxed">The premier adventure tour operator in Tajikistan, specializing in the Gorno-Badakhshan Autonomous Region and the legendary Pamir Highway.</p>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Destinations & Tours</h4>
+<ul class="space-y-3">
+<li><a class="hover:text-primary transition-colors" href="Destination.html">Karakul Lake</a></li>
+<li><a class="hover:text-primary transition-colors" href="Wakhan.html">Wakhan Valley</a></li>
+<li><a class="hover:text-primary transition-colors" href="Murghab.html">Murghab</a></li>
+<li><a class="hover:text-primary transition-colors" href="Pamirhighway.html">Pamir Highway Tour</a></li>
+<li><a class="hover:text-primary transition-colors" href="WakhanTour.html">Wakhan Tour</a></li>
+<li><a class="hover:text-primary transition-colors" href="TravelInfo.html">Travel Guide</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Contact</h4>
+<ul class="space-y-3">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">mail</span> info@taghotourism.tj</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">phone</span> +992 93 123 4567</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">location_on</span> Khorog, Tajikistan</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-slate-800 pt-8 text-sm text-center">© 2026 Tagho Tourism. All rights reserved.</div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
